@@ -1,0 +1,40 @@
+Hub_Name,City,State,PIN_Code,Operator,Connector_Types,Max_Power_kW,Charger_Guns,Tariff_INR_kWh
+BESCOM Indiranagar EV Plaza,Bengaluru,Karnataka,560038,BESCOM,CCS2 DC + Type-2 AC,60.0,4,10.5
+Ather Grid Koramangala 4th Block,Bengaluru,Karnataka,560034,Ather Grid,LECCS (2W Fast),3.5,4,12.0
+Tata Power EZ Orion Mall,Bengaluru,Karnataka,560055,Tata Power EZ Charge,CCS2 DC + Bharat DC-001,50.0,4,16.5
+Zeon Mysuru Ring Road Hub,Mysuru,Karnataka,570017,Zeon Charging,CCS2 DC,60.0,2,18.0
+Jio-bp Pulse BKC Superhub,Mumbai,Maharashtra,400051,Jio-bp pulse,CCS2 DC + Type-2 AC,120.0,8,17.5
+Tata Power Taj Lands End Bandra,Mumbai,Maharashtra,400050,Tata Power EZ Charge,CCS2 DC,60.0,2,18.0
+Statiq Hinjewadi Phase 2 Tech Park,Pune,Maharashtra,411057,Statiq,CCS2 DC + Type-2 AC,60.0,6,15.8
+Food Mall Khalapur Mumbai-Pune E-way,Pune,Maharashtra,410202,Tata Power / Jio-bp,CCS2 DC Dual Gun,120.0,6,19.0
+Statiq MIHAN Nagpur Highway Hub,Nagpur,Maharashtra,441108,Statiq,CCS2 DC,30.0,2,16.0
+BSES Rajdhani Nehru Place Hub,Delhi (NCT),Delhi,110019,BSES / Statiq,CCS2 DC + Bharat AC-001,60.0,6,11.5
+BluSmart & Jio-bp Dwarka Sector 21,Delhi (NCT),Delhi,110075,Jio-bp pulse,CCS2 DC Fleet Hub,60.0,12,12.0
+Battery Smart Connaught Swap Point,Delhi (NCT),Delhi,110001,Battery Smart,2W/3W Swap Dock,10.0,14,14.0
+Statiq DLF CyberHub Basement,Gurugram,Haryana,122002,Statiq,CCS2 DC + Type-2 AC,60.0,8,15.0
+Statiq Noida Sector 18 Metro,Noida / Ghaziabad,Uttar Pradesh,201301,Statiq,CCS2 DC + Type-2 AC,30.0,4,15.5
+Tata Power Gomti Nagar Phoenix,Lucknow,Uttar Pradesh,226010,Tata Power EZ Charge,CCS2 DC,30.0,2,16.5
+IOCL Agra-Lucknow Expressway Hub,Kanpur,Uttar Pradesh,209206,IOCL / Statiq,CCS2 DC,60.0,2,17.5
+IOCL Cantt Station EV Point,Varanasi,Uttar Pradesh,221002,IOCL,Bharat DC-001 + Type-2,15.0,2,15.0
+Zeon Express Avenue Mall,Chennai,Tamil Nadu,600002,Zeon Charging,CCS2 DC,60.0,4,17.0
+Relux OMR Sholinganallur Hub,Chennai,Tamil Nadu,600119,Relux / Tata Power,CCS2 DC + Type-2 AC,60.0,4,15.5
+Zeon Avinashi Road Fast Hub,Coimbatore,Tamil Nadu,641014,Zeon Charging,CCS2 DC,120.0,4,18.0
+Tata Power HITEC City Mindspace,Hyderabad,Telangana,500081,Tata Power EZ Charge,CCS2 DC + Type-2 AC,60.0,6,16.0
+Jio-bp Gachibowli Financial Dist,Hyderabad,Telangana,500032,Jio-bp pulse,CCS2 DC,120.0,4,17.2
+ChargeZone SG Highway Plaza,Ahmedabad,Gujarat,380054,ChargeZone,CCS2 DC,60.0,4,14.5
+SMC Vesu Canal Road EV Hub,Surat,Gujarat,395007,SMC / ChargeZone,CCS2 DC + Type-2 AC,30.0,4,12.8
+Fortum / Statiq MI Road Hub,Jaipur,Rajasthan,302001,Statiq,CCS2 DC + Type-2 AC,30.0,4,15.5
+ChargeZone Nathdwara Highway,Udaipur,Rajasthan,313301,ChargeZone,CCS2 DC,60.0,2,17.5
+KSEB Edappally Metro Pole Grid,Kochi,Kerala,682024,KSEB,Type-2 AC + Bharat AC,7.4,6,11.5
+GO EC Lulu Mall Kochi DC,Kochi,Kerala,682024,GO EC,CCS2 DC,60.0,4,16.5
+KSEB Technopark Phase 1,Thiruvananthapuram,Kerala,695581,KSEB,CCS2 DC + Type-2 AC,30.0,4,13.5
+Statiq Vijay Nagar Square,Indore,Madhya Pradesh,452010,Statiq,CCS2 DC,30.0,2,15.5
+Tata Power DB City Mall,Bhopal,Madhya Pradesh,462011,Tata Power EZ Charge,CCS2 DC,30.0,2,16.0
+IOCL Boring Road Plaza,Patna,Bihar,800001,IOCL / Statiq,Bharat DC-001 + Type-2,30.0,2,16.5
+Tata Power New Town Eco Park,Kolkata,West Bengal,700156,Tata Power EZ Charge,CCS2 DC + Type-2 AC,50.0,4,16.0
+TPCODL Patia Smart Grid Hub,Bhubaneswar,Odisha,751024,Tata Power / TPCODL,CCS2 DC,30.0,2,14.0
+APDCL GS Road Fast Station,Guwahati,Assam,781005,APDCL / IOCL,CCS2 DC + Bharat AC,30.0,2,15.5
+Tata Power MVP Colony Hub,Visakhapatnam,Andhra Pradesh,530017,Tata Power EZ Charge,CCS2 DC,30.0,2,15.5
+CSPDCL Marine Drive Raipur,Raipur,Chhattisgarh,492001,IOCL / CSPDCL,Bharat DC-001,15.0,2,14.5
+Statiq Elante Mall Hub,Chandigarh,Chandigarh,160002,Statiq,CCS2 DC + Type-2 AC,60.0,4,13.5
+Zeon Porvorim Highway Hub,Panaji / North Goa,Goa,403521,Zeon Charging,CCS2 DC,60.0,2,15.0

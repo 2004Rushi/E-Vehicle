@@ -1,0 +1,31 @@
+City,State,City_Tier,PIN_Prefix,Lat,Lon,Share_of_State_EVs,Share_of_State_PCS,Local_DISCOM,Dedicated_EV_Meter_INR,Active_CPO_Networks,Swap_Networks,RPO_Apt_EV_Friendly_Pct,Peak_Summer_Temp_C
+Bengaluru,Karnataka,Metro,560,12.9716,77.5946,0.56,0.68,BESCOM,4.5,"Tata Power, Ather Grid, BESCOM, Statiq, Zeon","Battery Smart, SUN Mobility, Yuma",48,38
+Mysuru,Karnataka,Tier-2,570,12.2958,76.6394,0.08,0.09,CESC Mysuru,4.5,"BESCOM/CESC, Tata Power, Zeon",Limited,35,34
+Mumbai,Maharashtra,Metro,400,19.076,72.8777,0.31,0.39,BEST / Adani / Tata Power,7.1,"Tata Power EZ Charge, Jio-bp, Adani, Statiq","SUN Mobility, Yuma",62,36
+Pune,Maharashtra,Metro,411,18.5204,73.8567,0.25,0.27,MSEDCL,7.1,"Tata Power, Ather Grid, Statiq, ChargeZone","Battery Smart, Yuma",42,34
+Nagpur,Maharashtra,Tier-2,440,21.1458,79.0882,0.09,0.08,MSEDCL,7.1,"Tata Power, Statiq, MSEDCL",SUN Mobility,28,44
+Delhi (NCT),Delhi,Metro,110,28.6139,77.209,1.0,1.0,BSES Rajdhani / Yamuna / TPDDL,4.5,"BSES, Tata Power, Statiq, Jio-bp, BluSmart","Battery Smart, SUN Mobility, Yuma",36,45
+Noida / Ghaziabad,Uttar Pradesh,Metro,201,28.5355,77.391,0.16,0.34,PVVNL,5.9,"Statiq, Tata Power, Jio-bp","Battery Smart, SUN Mobility",30,44
+Lucknow,Uttar Pradesh,Tier-2,226,26.8467,80.9462,0.15,0.19,MVVNL,5.9,"Tata Power, Statiq, IOCL",Battery Smart,24,44
+Kanpur,Uttar Pradesh,Tier-2,208,26.4499,80.3319,0.09,0.09,KESCO,5.9,"IOCL, Statiq",Battery Smart,22,44
+Varanasi,Uttar Pradesh,Tier-2,221,25.3176,82.9739,0.07,0.06,PuVVNL,5.9,"IOCL, EESL",Emerging,20,44
+Chennai,Tamil Nadu,Metro,600,13.0827,80.2707,0.38,0.48,TANGEDCO,6.2,"Tata Power, Zeon, Ather Grid, Relux","SUN Mobility, Yuma",45,39
+Coimbatore,Tamil Nadu,Tier-2,641,11.0168,76.9558,0.16,0.18,TANGEDCO,6.2,"Zeon Charging, Tata Power, Ather Grid",Limited,32,37
+Hyderabad,Telangana,Metro,500,17.385,78.4867,0.64,0.72,TGSPDCL,5.8,"Tata Power, Jio-bp, Statiq, Ather Grid","Battery Smart, SUN Mobility",46,42
+Ahmedabad,Gujarat,Metro,380,23.0225,72.5714,0.34,0.38,Torrent Power / UGVCL,4.1,"ChargeZone, Tata Power, Jio-bp",SUN Mobility,38,45
+Surat,Gujarat,Tier-2,395,21.1702,72.8311,0.24,0.25,DGVCL / Torrent,4.1,"ChargeZone, Tata Power, SMC",Battery Smart,32,42
+Jaipur,Rajasthan,Tier-2,302,26.9124,75.7873,0.33,0.39,JVVNL,6.0,"Statiq, Tata Power, Fortum, JVVNL",Battery Smart,30,45
+Udaipur,Rajasthan,Tier-3,313,24.5854,73.7125,0.08,0.1,AVVNL,6.0,"ChargeZone, Statiq, IOCL",None,20,43
+Kochi,Kerala,Tier-2,682,9.9312,76.2673,0.26,0.3,KSEB,5.5,"KSEB, Tata Power, Zeon, GO EC",Limited,35,34
+Thiruvananthapuram,Kerala,Tier-2,695,8.5241,76.9366,0.17,0.19,KSEB,5.5,"KSEB, Tata Power, GO EC",None,30,34
+Indore,Madhya Pradesh,Tier-2,452,22.7196,75.8577,0.27,0.34,MPPKVVCL,5.9,"Tata Power, Statiq, AICTSL",Battery Smart,28,43
+Bhopal,Madhya Pradesh,Tier-2,462,23.2599,77.4126,0.19,0.22,MPMKVVCL,5.9,"Tata Power, Statiq, IOCL",Limited,25,43
+Patna,Bihar,Tier-2,800,25.5941,85.1376,0.24,0.42,PESU / NBPDCL,6.1,"IOCL, Statiq, Tata Power",Battery Smart (Emerging),18,43
+Kolkata,West Bengal,Metro,700,22.5726,88.3639,0.32,0.56,CESC,6.2,"Tata Power, IOCL, Statiq, HIDCO",SUN Mobility,34,40
+Gurugram,Haryana,Metro,122,28.4595,77.0266,0.41,0.52,DHBVN,5.5,"Statiq, BluSmart, Tata Power, Jio-bp","Battery Smart, Yuma",44,45
+Bhubaneswar,Odisha,Tier-2,751,20.2961,85.8245,0.28,0.4,TPCODL,5.0,"Tata Power, IOCL, CRUT",Limited,28,42
+Guwahati,Assam,Tier-2,781,26.1445,91.7362,0.25,0.46,APDCL,5.7,"IOCL, Tata Power, APDCL",None,18,38
+Visakhapatnam,Andhra Pradesh,Tier-2,530,17.6868,83.2185,0.26,0.3,APEPDCL,5.6,"Tata Power, NTPC, Ather Grid",Limited,24,39
+Raipur,Chhattisgarh,Tier-2,492,21.2514,81.6296,0.29,0.37,CSPDCL,5.0,"IOCL, Tata Power, EESL",None,22,43
+Chandigarh,Chandigarh,Tier-2,160,30.7333,76.7794,0.95,0.95,Chandigarh Electricity Dept,4.2,"EESL, Tata Power, Statiq",SUN Mobility,42,42
+Panaji / North Goa,Goa,Tier-3,403,15.4909,73.8278,0.58,0.62,Goa Electricity Dept,4.2,"Tata Power, Zeon, Ather Grid",SUN Mobility,38,36

@@ -1,0 +1,24 @@
+{
+  "pipeline_run_utc": "2026-12-08T12:23:56.460088+00:00",
+  "total_monthly_records": 10368,
+  "total_brand_records": 4088,
+  "states_covered": 36,
+  "cities_covered": 30,
+  "charging_hubs_listed": 39,
+  "years_covered": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "total_pcs_india": 29277,
+  "latest_year_ev_total": 2270425,
+  "sources": [
+    "MoRTH VAHAN 4.0 Dashboard (2020-2025 EV Registrations by State, Segment & OEM)",
+    "Ministry of Power / BEE / PIB State-wise Public Charging Stations (29,277 PCS)",
+    "Kaggle 'Electric Vehicle Sales by State in India' Canonical Schema",
+    "DISCOM EV Meter Tariffs (BSES/BESCOM/MSEDCL/TANGEDCO/GUJ), PM E-DRIVE & Battery Swap Networks"
+  ]
+}

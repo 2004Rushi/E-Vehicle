@@ -1,0 +1,14 @@
+Corridor,States_Covered,Region,Distance_KM,Active_Fast_Chargers,Recommended_Stations_25km,Readiness_Status,Lifestyle_Guidance
+Mumbai - Pune Expressway,Maharashtra,West,150,42,12,EV Ready,"Dense Tata Power, Jio-bp & Statiq CCS2 DC chargers at food plazas; zero range anxiety."
+Bengaluru - Mysuru Corridor,Karnataka,South,145,38,12,EV Ready,Strong BESCOM + private 60kW+ fast chargers every 15-20 km.
+Delhi - Gurugram - Jaipur (NH-48),Delhi / Haryana / Rajasthan,North,275,58,22,EV Ready,"Well-covered highway hubs at Neemrana, Behror & Shahpura."
+Chennai - Vellore - Bengaluru (NH-48),Tamil Nadu / Karnataka,South,345,54,28,EV Ready,Reliable fast chargers along Krishnagiri & Ambur; occasional weekend queues.
+Delhi - Chandigarh (NH-44),Delhi / Haryana / Punjab,North,250,46,20,EV Ready,"Murthal, Karnal & Ambala dhabas widely equipped with 30-60 kW DC units."
+Ahmedabad - Vadodara - Surat (NE-1/NH-48),Gujarat,West,265,34,22,Moderate Gap,Good coverage near cities; faster 120 kW multi-gun hubs needed at Bharuch.
+Hyderabad - Vijayawada (NH-65),Telangana / Andhra Pradesh,South,275,29,22,Moderate Gap,"Suryapet midway clusters active, but backup chargers sparse during festive rush."
+Kochi - Thrissur - Kozhikode (NH-66),Kerala,South,190,26,16,Moderate Gap,"Urban town coverage good, though high EV density creates peak wait times."
+Lucknow - Kanpur - Varanasi,Uttar Pradesh,North,320,14,26,High Gap,Severe CCS2 fast-charger deficit despite UP leading national EV unit registrations.
+Jaipur - Ajmer - Udaipur,Rajasthan,North,395,19,32,High Gap,Long stretches beyond Kishangarh need redundant 60 kW highway stations.
+Indore - Bhopal - Jabalpur,Madhya Pradesh,Central,510,18,40,High Gap,Rapid metro 2W growth outpacing intercity highway DC infrastructure.
+Patna - Gaya - Siliguri Corridor,Bihar / West Bengal,East,460,9,36,Critical Gap,Heavy 3W/2W adoption but acute absence of reliable intercity 4W fast chargers.
+Guwahati - Shillong - Silchar,Assam / Meghalaya,North-East,310,8,25,Critical Gap,Terrain elevation increases kWh/km consumption; hilly stretches need dedicated DC backups.

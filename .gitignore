@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.streamlit/secrets.toml
+data/raw/uploaded_custom_ev.csv
+*.log
+.env
